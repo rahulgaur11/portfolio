@@ -8,5 +8,5 @@ while read -r sum path; do
   curl -fsS --retry 3 --create-dirs -o "public/$path" "$BASE/$path"
 done < live-files.sha1
 (cd public && sha1sum -c --quiet ../live-files.sha1)
-cp index.html public/
+cp index.html script.js public/
 cp -r assets/. public/assets/
