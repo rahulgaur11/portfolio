@@ -269,10 +269,10 @@ html:has(.viewer[open]){overflow:hidden}
 /* added: face, price hint, reviews, portrait */
 .role .face{width:2.1rem;height:2.1rem;border-radius:50%;object-fit:cover;object-position:50% 30%}
 .role:has(.face)::before{display:none}
-.from{margin:1.4rem 0 0;font-size:var(--t-sm);color:var(--graphite)}
+.hero-side .from{margin:1.2rem 0 0;font-size:var(--t-sm);color:var(--graphite)}
 .from b{color:var(--ink);font-weight:600}
 .from a{color:var(--ink);font-weight:600;margin-left:.35rem}
-.hero-status{display:none;margin-top:1rem}
+.hero-side .hero-status{display:none;margin:1rem 0 0;font-size:.875rem}
 .proof{background:var(--sheet);padding:clamp(4rem,2.5rem + 5vw,7.5rem) 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
 .proof-head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:2rem;align-items:end;margin-bottom:clamp(2.5rem,1.5rem + 3vw,4rem)}
 .proof-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin:0;border-top:1px solid var(--ink);padding-top:1.2rem}
@@ -295,10 +295,12 @@ html:has(.viewer[open]){overflow:hidden}
 .proof-note a+a{margin-left:.6rem;font-weight:600}
 .extras.solo{grid-template-columns:1fr}
 .extras.solo .rescue-grid{max-width:980px}
-.portrait{margin:0 0 2rem;max-width:240px}
+.portrait{margin:0;align-self:start}
+.about:has(.portrait){grid-template-columns:minmax(0,3fr) minmax(0,5fr) minmax(0,4fr);gap:clamp(1.75rem,1rem + 3vw,4rem)}
+@media (max-width:920px){.about:has(.portrait){grid-template-columns:1fr}.portrait{max-width:260px}}
 .portrait img{border-radius:14px;aspect-ratio:4/5;object-fit:cover}
 .portrait figcaption{margin-top:.7rem;font-size:.875rem;color:var(--graphite)}
-@media (max-width:1100px){.hero .hero-status{display:inline-flex}}
+@media (max-width:1100px){.hero-side .hero-status{display:inline-flex}}
 @media (max-width:920px){.proof-head{grid-template-columns:1fr}.quotes{grid-template-columns:1fr 1fr}.q-lead{grid-row:auto;grid-column:1/-1}.quotes .q:last-child{grid-column:auto}}
 @media (max-width:760px){.proof-stats{grid-template-columns:1fr 1fr;row-gap:1.2rem}.quotes{grid-template-columns:1fr}}
 
@@ -586,9 +588,10 @@ html:has(.viewer[open]){overflow:hidden}
 
 <section class="section" id="about">
   <div class="wrap about">
+    <figure class="portrait"><img src="assets/img/rahul-480.webp" srcset="assets/img/rahul-480.webp 480w, assets/img/rahul-800.webp 800w" sizes="(max-width: 920px) 60vw, 240px" width="800" height="1000" alt="Rahul Gaur, smiling, in glasses and a white shirt" loading="lazy" decoding="async"><figcaption>You work with me directly, from brief to final file.</figcaption></figure>
     <div class="about-body">
       <h2 class="h2" style="margin-bottom:2rem">About</h2>
-      <figure class="portrait"><img src="assets/img/rahul-480.webp" srcset="assets/img/rahul-480.webp 480w, assets/img/rahul-800.webp 800w" sizes="(max-width: 920px) 60vw, 240px" width="800" height="1000" alt="Rahul Gaur, smiling, in glasses and a white shirt" loading="lazy" decoding="async"><figcaption>You work with me directly, from brief to final file.</figcaption></figure>
+
       <p class="about-lead">I came to slides from science, not art school.</p>
       <p>I studied biomedical science and then biotechnology. Since 2022 I’ve designed presentations and pitch decks for clients on Freelancer.com, and I write about AI tools and workflows for <em>Write A Catalyst</em> on Medium.</p>
       <p>Because I write and design, I can take a deck from a messy brief to finished slides on my own: the argument, the slide copy and the design, in one consistent voice.</p>
