@@ -10,14 +10,14 @@
 <meta property="og:description" content="Presentation design, pitch decks, content &amp; SEO writing and AI-assisted graphics. 4.6/5 from Freelancer.com clients.">
 <meta property="og:url" content="https://rahul-gaur-portfolio.vercel.app/">
 <link rel="canonical" href="https://rahul-gaur-portfolio.vercel.app/">
-<meta property="og:image" content="https://rahul-gaur-portfolio.vercel.app/assets/og.png">
+<meta property="og:image" content="https://rahul-gaur-portfolio.vercel.app/assets/og-2027.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Rahul Gaur: Pitch decks written and designed by one person, beside the EcoNest deck cover">
+<meta property="og:image:alt" content="Rahul Gaur: Pitch decks that tell a clear story, beside slides from recent decks">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Rahul Gaur · Pitch decks written and designed by one person">
 <meta name="twitter:description" content="Presentation design, pitch decks, content &amp; SEO writing and AI-assisted graphics.">
-<meta name="twitter:image" content="https://rahul-gaur-portfolio.vercel.app/assets/og.png">
+<meta name="twitter:image" content="https://rahul-gaur-portfolio.vercel.app/assets/og-2027.png">
 <meta name="theme-color" content="#E9ECE7">
 <meta name="contact-email" content="rahulgaur11work@gmail.com">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -265,6 +265,43 @@ html:has(.viewer[open]){overflow:hidden}
 .js .hero-copy>*:nth-child(2){animation-delay:.12s}
 .js .ring{animation:rise 1s var(--ease) both}
 
+
+/* added: face, price hint, reviews, portrait */
+.role .face{width:2.1rem;height:2.1rem;border-radius:50%;object-fit:cover;object-position:50% 30%}
+.role:has(.face)::before{display:none}
+.from{margin:1.4rem 0 0;font-size:var(--t-sm);color:var(--graphite)}
+.from b{color:var(--ink);font-weight:600}
+.from a{color:var(--ink);font-weight:600;margin-left:.35rem}
+.hero-status{display:none;margin-top:1rem}
+.proof{background:var(--sheet);padding:clamp(4rem,2.5rem + 5vw,7.5rem) 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.proof-head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:2rem;align-items:end;margin-bottom:clamp(2.5rem,1.5rem + 3vw,4rem)}
+.proof-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin:0;border-top:1px solid var(--ink);padding-top:1.2rem}
+.proof-stats div{display:flex;flex-direction:column-reverse}
+.proof-stats dt{font-size:.875rem;color:var(--graphite)}
+.proof-stats dd{margin:0;font:600 clamp(1.9rem,1.5rem + 1.2vw,2.7rem)/1.05 var(--sans);letter-spacing:-.04em}
+.proof-stats dd small{font-size:.5em;color:var(--graphite);font-weight:500}
+.quotes{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:auto auto;gap:14px}
+.q{margin:0;padding:clamp(1.4rem,1rem + 1.2vw,2rem);border-radius:16px;background:var(--paper);display:flex;flex-direction:column;justify-content:space-between;gap:1.5rem}
+.q p{margin:0;font:italic 400 clamp(1.3rem,1.05rem + .8vw,1.75rem)/1.18 var(--serif);color:var(--pine)}
+.q-lead{grid-row:span 2;background:var(--pine);}
+.q-lead p{color:var(--sheet);font-size:clamp(1.8rem,1.3rem + 1.8vw,2.9rem)}
+.q cite{font:normal 600 .9375rem/1.4 var(--sans);color:var(--ink)}
+.q cite span{display:block;font-weight:400;font-size:.8125rem;color:var(--graphite)}
+.q-lead cite{color:var(--sheet)}
+.q-lead cite span{color:#B9D0C6}
+.quotes .q:last-child{grid-column:2/4}
+.proof-note{margin:1.4rem 0 0;font-size:.875rem;color:var(--graphite)}
+.proof-note a{color:var(--ink)}
+.proof-note a+a{margin-left:.6rem;font-weight:600}
+.extras.solo{grid-template-columns:1fr}
+.extras.solo .rescue-grid{max-width:980px}
+.portrait{margin:0 0 2rem;max-width:240px}
+.portrait img{border-radius:14px;aspect-ratio:4/5;object-fit:cover}
+.portrait figcaption{margin-top:.7rem;font-size:.875rem;color:var(--graphite)}
+@media (max-width:1100px){.hero .hero-status{display:inline-flex}}
+@media (max-width:920px){.proof-head{grid-template-columns:1fr}.quotes{grid-template-columns:1fr 1fr}.q-lead{grid-row:auto;grid-column:1/-1}.quotes .q:last-child{grid-column:auto}}
+@media (max-width:760px){.proof-stats{grid-template-columns:1fr 1fr;row-gap:1.2rem}.quotes{grid-template-columns:1fr}}
+
 /* ---------- responsive ---------- */
 @media (max-width:1100px){
   .head-in{grid-template-columns:auto 1fr}
@@ -330,9 +367,9 @@ html:has(.viewer[open]){overflow:hidden}
       <li class="ring-card"><a href="#ev" aria-label="The Electric Decade, market research"><img src="assets/img/ev-numbers-800.webp" width="800" height="450" alt="EV deck slide: Four Numbers That Define 2026" decoding="async"></a></li>
       <li class="ring-card"><a href="#onboarding" aria-label="Working in Saudi Arabia, onboarding deck"><img src="assets/img/onboarding-cover-800.webp" width="800" height="450" alt="Onboarding deck cover slide: Navigating Saudi Arabian Culture" decoding="async"></a></li>
       <li class="ring-card"><a href="#helioport" aria-label="Helioport cover"><img src="assets/img/helio-cover-800.webp" width="800" height="450" alt="Helioport cover: rooftop solar for warehouses" decoding="async"></a></li>
-      <li class="ring-card"><a href="#econest" aria-label="EcoNest, investor pitch deck"><img src="assets/img/econest-ecosystem-800.webp" width="800" height="450" alt="EcoNest deck slide: Product Ecosystem" decoding="async"></a></li>
+      <li class="ring-card"><a href="#onboarding" aria-label="Working in Saudi Arabia, country overview"><img src="assets/img/onboarding-glance-800.webp" width="800" height="450" alt="Onboarding deck slide: Saudi Arabia at a Glance" decoding="async"></a></li>
       <li class="ring-card"><a href="#kelpra" aria-label="Kelpra, traction"><img src="assets/img/kelpra-traction-800.webp" width="800" height="450" alt="Kelpra traction slide, illustrative" decoding="async"></a></li>
-      <li class="ring-card"><a href="#halffried" aria-label="Half Fried, website concept"><img src="assets/img/halffried-hero-800.webp" width="800" height="450" alt="Half Fried concept website on desktop and phone" decoding="async"></a></li>
+      <li class="ring-card"><a href="#ev" aria-label="The Electric Decade, software timeline"><img src="assets/img/ev-software-800.webp" width="800" height="450" alt="EV deck slide: The Vehicle Is Becoming a Software Product" decoding="async"></a></li>
       <li class="ring-card"><a href="#curb-to-cubicle" aria-label="Curb to Cubicle, the team"><img src="assets/img/curb-people-800.webp" width="800" height="450" alt="Curb to Cubicle slide: 30+ hours a week, a mostly full-time team" decoding="async"></a></li>
       <li class="ring-card"><a href="#ev" aria-label="The Electric Decade, market landscape"><img src="assets/img/ev-market-800.webp" width="800" height="450" alt="The Electric Decade market landscape tables" decoding="async"></a></li>
       <li class="ring-card"><a href="#helioport" aria-label="Helioport, daytime demand"><img src="assets/img/helio-demand-800.webp" width="800" height="450" alt="Helioport chart comparing solar output with warehouse demand" decoding="async"></a></li>
@@ -342,30 +379,46 @@ html:has(.viewer[open]){overflow:hidden}
 
   <div class="wrap hero-copy">
     <div>
-      <p class="role">Presentation designer &amp; writer, India</p>
+      <p class="role"><img class="face" src="assets/img/rahul-160.webp" width="160" height="200" alt="">Rahul Gaur, presentation designer &amp; writer in India</p>
       <h1 class="display">Pitch decks that tell <span>a clear story.</span></h1>
     </div>
     <div class="hero-side">
       <p>Send me your rough notes or an existing deck. I’ll shape the narrative, write the copy and design slides you can edit yourself.</p>
       <dl class="stats">
-        <div><dt>Freelancer.com rating, 6 reviews</dt><dd>4.6<small>/5</small></dd></div>
+        <div><dt>Freelancer rating, 6 reviews</dt><dd>4.6<small>/5</small></dd></div>
+        <div><dt>Jobs delivered on time</dt><dd>100<small>%</small></dd></div>
         <div><dt>Freelancing since</dt><dd>2022</dd></div>
-        <div><dt>Projects on this page</dt><dd>7</dd></div>
       </dl>
       <div class="hero-actions">
         <a class="pill pill-ink" data-email href="mailto:rahulgaur11work@gmail.com?subject=Deck%20enquiry&amp;body=Project%20goal%3A%20%0AAudience%3A%20%0ADeadline%3A%20%0ADeck%20link%3A%20">Discuss a project</a>
         <a class="pill pill-line" href="#work">See the work</a>
       </div>
+      <p class="from">Pitch decks from <b>₹12,999</b> ($449). <a href="#services">See all prices</a></p>
+      <p class="status hero-status">Taking new projects</p>
     </div>
   </div>
 </section>
 
-<aside class="quote-band" aria-label="Client review">
+<section class="proof" aria-labelledby="proof-h">
   <div class="wrap">
-    <p><b>4.6/5</b> from 6 Freelancer.com client reviews. Decks for smart-home, electric-vehicle and corporate-onboarding projects.</p>
-    <blockquote class="iq">“I highly recommend working with Rahul. Beautiful PowerPoint designs.”<cite>Colleen, 5.0 on <a href="https://www.freelancer.com/u/rahulgaur86431" target="_blank" rel="noopener">Freelancer.com</a></cite></blockquote>
+    <div class="proof-head">
+      <h2 id="proof-h" class="h2">What clients said</h2>
+      <dl class="proof-stats">
+        <div><dt>Rating from 6 reviews</dt><dd>4.6<small>/5</small></dd></div>
+        <div><dt>Jobs completed</dt><dd>100<small>%</small></dd></div>
+        <div><dt>On time</dt><dd>100<small>%</small></dd></div>
+        <div><dt>On budget</dt><dd>100<small>%</small></dd></div>
+      </dl>
+    </div>
+    <div class="quotes">
+      <blockquote class="q q-lead"><p>“I highly recommend working with Rahul. Beautiful PowerPoint designs.”</p><cite>Colleen, United States<span>PowerPoint presentation, 5.0</span></cite></blockquote>
+      <blockquote class="q"><p>“Great to work with Rahul fast and to the point”</p><cite>Mohammad, Saudi Arabia<span>Cultural onboarding presentation, 5.0</span></cite></blockquote>
+      <blockquote class="q"><p>“Rahul was great to work with. Good design!”</p><cite>Richard, United States<span>Educational document layout, 5.0</span></cite></blockquote>
+      <blockquote class="q"><p>“It was a pleasure working with Rahul”</p><cite>Samir, India<span>Pitch deck review, 5.0</span></cite></blockquote>
+    </div>
+    <p class="proof-note">Reviews and figures from my <a href="https://www.freelancer.in/u/rahulgaur86431" target="_blank" rel="noopener">Freelancer profile</a>, identity and payment verified. <a href="https://www.freelancer.in/u/rahulgaur86431" target="_blank" rel="noopener">Read all reviews <span aria-hidden="true">↗</span></a></p>
   </div>
-</aside>
+</section>
 
 <section class="section" id="work">
   <div class="wrap">
@@ -376,17 +429,15 @@ html:has(.viewer[open]){overflow:hidden}
 
     <ol class="index" aria-label="Project index">
       <li><a href="#curb-to-cubicle"><span class="n">01</span><span class="nm">Curb to Cubicle</span><span class="ty">Sales presentation, 22 slides</span><span class="st">Concept project</span><span class="go" aria-hidden="true">↓</span></a></li>
-      <li><a href="#kelpra"><span class="n">02</span><span class="nm">Kelpra</span><span class="ty">Seed pitch deck, 12 slides</span><span class="st">Concept project</span><span class="go" aria-hidden="true">↓</span></a></li>
-      <li><a href="#helioport"><span class="n">03</span><span class="nm">Helioport</span><span class="ty">Sales proposal, 10 slides</span><span class="st">Concept project</span><span class="go" aria-hidden="true">↓</span></a></li>
-      <li><a href="#econest"><span class="n">04</span><span class="nm">EcoNest</span><span class="ty">Investor pitch deck, 12 slides</span><span class="st"></span><span class="go" aria-hidden="true">↓</span></a></li>
-      <li><a href="#onboarding"><span class="n">05</span><span class="nm">Working in Saudi Arabia</span><span class="ty">Employee onboarding</span><span class="st">Client project</span><span class="go" aria-hidden="true">↓</span></a></li>
-      <li><a href="#ev"><span class="n">06</span><span class="nm">The Electric Decade</span><span class="ty">Market research, 15 slides</span><span class="st"></span><span class="go" aria-hidden="true">↓</span></a></li>
-      <li><a href="#halffried"><span class="n">07</span><span class="nm">Half Fried</span><span class="ty">Website concept</span><span class="st">Unofficial demo</span><span class="go" aria-hidden="true">↓</span></a></li>
+      <li><a href="#onboarding"><span class="n">02</span><span class="nm">Working in Saudi Arabia</span><span class="ty">Employee onboarding</span><span class="st">Client project</span><span class="go" aria-hidden="true">↓</span></a></li>
+      <li><a href="#kelpra"><span class="n">03</span><span class="nm">Kelpra</span><span class="ty">Seed pitch deck, 12 slides</span><span class="st">Concept project</span><span class="go" aria-hidden="true">↓</span></a></li>
+      <li><a href="#helioport"><span class="n">04</span><span class="nm">Helioport</span><span class="ty">Sales proposal, 10 slides</span><span class="st">Concept project</span><span class="go" aria-hidden="true">↓</span></a></li>
+      <li><a href="#ev"><span class="n">05</span><span class="nm">The Electric Decade</span><span class="ty">Market research, 15 slides</span><span class="st"></span><span class="go" aria-hidden="true">↓</span></a></li>
     </ol>
 
     <article class="case" id="curb-to-cubicle">
       <div class="case-copy">
-        <p class="case-no">01 of 07</p>
+        <p class="case-no">01 of 05</p>
         <h3>Curb to Cubicle</h3>
         <p class="problem">How do you sell one cleaning team for a whole building, from the parking lot to the desks?</p>
         <p class="how">I walked the client through the building in seven stops, put the fixed price per square foot on one slide, and added a short playbook that sales reps can use on calls. Designed in Canva.</p>
@@ -397,9 +448,21 @@ html:has(.viewer[open]){overflow:hidden}
       <div class="gallery"><figure data-label="Cover"><img src="assets/img/curb-cover-800.webp" srcset="assets/img/curb-cover-480.webp 480w, assets/img/curb-cover-800.webp 800w, assets/img/curb-cover-1200.webp 1200w, assets/img/curb-cover-1600.webp 1600w, assets/img/curb-cover-2400.webp 2400w" sizes="(max-width: 920px) 95vw, 60vw" width="2400" height="1350" alt="Curb to Cubicle cover: Clean starts at the curb, over a glass office entrance" loading="lazy" decoding="async"></figure><figure data-label="The model"><img src="assets/img/curb-model-800.webp" srcset="assets/img/curb-model-480.webp 480w, assets/img/curb-model-800.webp 800w, assets/img/curb-model-1200.webp 1200w, assets/img/curb-model-1600.webp 1600w, assets/img/curb-model-2400.webp 2400w" sizes="(max-width: 920px) 95vw, 60vw" width="2400" height="1350" alt="Curb to Cubicle slide: One team. Seven stops. Every surface in between, a route from curb to cubicle" loading="lazy" decoding="async"></figure><figure data-label="The team"><img src="assets/img/curb-people-800.webp" srcset="assets/img/curb-people-480.webp 480w, assets/img/curb-people-800.webp 800w, assets/img/curb-people-1200.webp 1200w, assets/img/curb-people-1600.webp 1600w, assets/img/curb-people-2400.webp 2400w" sizes="(max-width: 920px) 95vw, 60vw" width="2400" height="1350" alt="Curb to Cubicle slide: 30+ hours a week, a mostly full-time team beside a photo of a cleaner pressure washing a walkway" loading="lazy" decoding="async"></figure></div>
     </article>
 
+    <article class="case" id="onboarding">
+      <div class="case-copy">
+        <p class="case-no">02 of 05</p>
+        <h3>Working in Saudi Arabia</h3>
+        <p class="problem">An American manager needed a quick introduction to Saudi workplace culture.</p>
+        <p class="how">I used infographics to explain business etiquette and religious customs, with links to videos for more context.</p>
+        <dl class="facts"><div><dt>Format</dt><dd>Employee onboarding</dd></div><div><dt>Status</dt><dd>Client project</dd></div></dl>
+        <blockquote class="iq">“Great to work with Rahul fast and to the point”<cite>Mohammad, 5.0 on Freelancer.com</cite></blockquote>
+      </div>
+      <div class="gallery"><figure data-label="Cover"><img src="assets/img/onboarding-cover-800.webp" srcset="assets/img/onboarding-cover-480.webp 480w, assets/img/onboarding-cover-800.webp 800w, assets/img/onboarding-cover-1200.webp 1200w, assets/img/onboarding-cover-1600.webp 1600w, assets/img/onboarding-cover-2400.webp 2400w" sizes="(max-width: 920px) 95vw, 60vw" width="2400" height="1350" alt="Onboarding deck cover slide: Navigating Saudi Arabian Culture" loading="lazy" decoding="async"></figure><figure data-label="Country overview"><img src="assets/img/onboarding-glance-800.webp" srcset="assets/img/onboarding-glance-480.webp 480w, assets/img/onboarding-glance-800.webp 800w, assets/img/onboarding-glance-1200.webp 1200w, assets/img/onboarding-glance-1600.webp 1600w, assets/img/onboarding-glance-2400.webp 2400w" sizes="(max-width: 920px) 95vw, 60vw" width="2400" height="1350" alt="Onboarding deck slide: Saudi Arabia at a Glance" loading="lazy" decoding="async"></figure><figure data-label="Daily life"><img src="assets/img/onboarding-religion-800.webp" srcset="assets/img/onboarding-religion-480.webp 480w, assets/img/onboarding-religion-800.webp 800w, assets/img/onboarding-religion-1200.webp 1200w, assets/img/onboarding-religion-1600.webp 1600w, assets/img/onboarding-religion-2400.webp 2400w" sizes="(max-width: 920px) 95vw, 60vw" width="2400" height="1350" alt="Onboarding deck slide: The Role of Religion in Daily Life" loading="lazy" decoding="async"></figure></div>
+    </article>
+
     <article class="case" id="kelpra">
       <div class="case-copy">
-        <p class="case-no">02 of 07</p>
+        <p class="case-no">03 of 05</p>
         <h3>Kelpra</h3>
         <p class="problem">How do you pitch seaweed packaging to seed investors?</p>
         <p class="how">I built the story from the waste problem to a $3M ask, with one idea per slide and charts for market size, traction and use of funds.</p>
@@ -412,7 +475,7 @@ html:has(.viewer[open]){overflow:hidden}
 
     <article class="case" id="helioport">
       <div class="case-copy">
-        <p class="case-no">03 of 07</p>
+        <p class="case-no">04 of 05</p>
         <h3>Helioport</h3>
         <p class="problem">Can a warehouse roof pay for its solar panels in eight years?</p>
         <p class="how">I put the payback answer up front, then showed the assumption it depends on: how much of the power the warehouse uses itself.</p>
@@ -423,32 +486,9 @@ html:has(.viewer[open]){overflow:hidden}
       <div class="gallery"><figure data-label="Cover"><img src="assets/img/helio-cover-800.webp" srcset="assets/img/helio-cover-480.webp 480w, assets/img/helio-cover-800.webp 800w, assets/img/helio-cover-1200.webp 1200w, assets/img/helio-cover-1600.webp 1600w, assets/img/helio-cover-2400.webp 2400w" sizes="(max-width: 920px) 95vw, 60vw" width="2400" height="1350" alt="Helioport cover: rooftop solar for warehouses" loading="lazy" decoding="async"></figure><figure data-label="Payback"><img src="assets/img/helio-payback-800.webp" srcset="assets/img/helio-payback-480.webp 480w, assets/img/helio-payback-800.webp 800w, assets/img/helio-payback-1200.webp 1200w, assets/img/helio-payback-1600.webp 1600w, assets/img/helio-payback-2400.webp 2400w" sizes="(max-width: 920px) 95vw, 60vw" width="2400" height="1350" alt="Helioport slide: 7.3 year illustrative simple payback" loading="lazy" decoding="async"></figure><figure data-label="Daytime demand"><img src="assets/img/helio-demand-800.webp" srcset="assets/img/helio-demand-480.webp 480w, assets/img/helio-demand-800.webp 800w, assets/img/helio-demand-1200.webp 1200w, assets/img/helio-demand-1600.webp 1600w, assets/img/helio-demand-2400.webp 2400w" sizes="(max-width: 920px) 95vw, 60vw" width="2400" height="1350" alt="Helioport chart comparing solar output with warehouse demand over a day" loading="lazy" decoding="async"></figure></div>
     </article>
 
-    <article class="case" id="econest">
-      <div class="case-copy">
-        <p class="case-no">04 of 07</p>
-        <h3>EcoNest</h3>
-        <p class="problem">How do four smart home products work together?</p>
-        <p class="how">I used one diagram to show how the products connect, then mapped out how EcoNest would reach its first customers.</p>
-        <dl class="facts"><div><dt>Format</dt><dd>Investor pitch deck</dd></div><div><dt>Length</dt><dd>12 slides</dd></div></dl>
-      </div>
-      <div class="gallery"><figure data-label="Market opportunity"><img src="assets/img/econest-market-800.webp" srcset="assets/img/econest-market-480.webp 480w, assets/img/econest-market-800.webp 800w, assets/img/econest-market-1200.webp 1200w, assets/img/econest-market-1600.webp 1600w, assets/img/econest-market-2400.webp 2400w" sizes="(max-width: 920px) 95vw, 60vw" width="2400" height="1350" alt="EcoNest deck slide: Market Opportunity, $163B global market and $1.5B initial target" loading="lazy" decoding="async"></figure><figure data-label="Product ecosystem"><img src="assets/img/econest-ecosystem-800.webp" srcset="assets/img/econest-ecosystem-480.webp 480w, assets/img/econest-ecosystem-800.webp 800w, assets/img/econest-ecosystem-1200.webp 1200w, assets/img/econest-ecosystem-1600.webp 1600w, assets/img/econest-ecosystem-2400.webp 2400w" sizes="(max-width: 920px) 95vw, 60vw" width="2400" height="1350" alt="EcoNest deck slide: Product Ecosystem, four connected parts around a ring diagram" loading="lazy" decoding="async"></figure><figure data-label="Launch strategy"><img src="assets/img/econest-gtm-800.webp" srcset="assets/img/econest-gtm-480.webp 480w, assets/img/econest-gtm-800.webp 800w, assets/img/econest-gtm-1200.webp 1200w, assets/img/econest-gtm-1600.webp 1600w, assets/img/econest-gtm-2400.webp 2400w" sizes="(max-width: 920px) 95vw, 60vw" width="2400" height="1350" alt="EcoNest deck slide: Go-to-Market Strategy pyramid" loading="lazy" decoding="async"></figure></div>
-    </article>
-
-    <article class="case" id="onboarding">
-      <div class="case-copy">
-        <p class="case-no">05 of 07</p>
-        <h3>Working in Saudi Arabia</h3>
-        <p class="problem">An American manager needed a quick introduction to Saudi workplace culture.</p>
-        <p class="how">I used infographics to explain business etiquette and religious customs, with links to videos for more context.</p>
-        <dl class="facts"><div><dt>Format</dt><dd>Employee onboarding</dd></div><div><dt>Status</dt><dd>Client project</dd></div></dl>
-        <blockquote class="iq">“Great to work with Rahul fast and to the point”<cite>Mohammad, 5.0 on Freelancer.com</cite></blockquote>
-      </div>
-      <div class="gallery"><figure data-label="Cover"><img src="assets/img/onboarding-cover-800.webp" srcset="assets/img/onboarding-cover-480.webp 480w, assets/img/onboarding-cover-800.webp 800w, assets/img/onboarding-cover-1200.webp 1200w, assets/img/onboarding-cover-1600.webp 1600w, assets/img/onboarding-cover-2400.webp 2400w" sizes="(max-width: 920px) 95vw, 60vw" width="2400" height="1350" alt="Onboarding deck cover slide: Navigating Saudi Arabian Culture" loading="lazy" decoding="async"></figure><figure data-label="Country overview"><img src="assets/img/onboarding-glance-800.webp" srcset="assets/img/onboarding-glance-480.webp 480w, assets/img/onboarding-glance-800.webp 800w, assets/img/onboarding-glance-1200.webp 1200w, assets/img/onboarding-glance-1600.webp 1600w, assets/img/onboarding-glance-2400.webp 2400w" sizes="(max-width: 920px) 95vw, 60vw" width="2400" height="1350" alt="Onboarding deck slide: Saudi Arabia at a Glance" loading="lazy" decoding="async"></figure><figure data-label="Daily life"><img src="assets/img/onboarding-religion-800.webp" srcset="assets/img/onboarding-religion-480.webp 480w, assets/img/onboarding-religion-800.webp 800w, assets/img/onboarding-religion-1200.webp 1200w, assets/img/onboarding-religion-1600.webp 1600w, assets/img/onboarding-religion-2400.webp 2400w" sizes="(max-width: 920px) 95vw, 60vw" width="2400" height="1350" alt="Onboarding deck slide: The Role of Religion in Daily Life" loading="lazy" decoding="async"></figure></div>
-    </article>
-
     <article class="case" id="ev">
       <div class="case-copy">
-        <p class="case-no">06 of 07</p>
+        <p class="case-no">05 of 05</p>
         <h3>The Electric Decade</h3>
         <p class="problem">Where does India fit in the global shift to electric vehicles?</p>
         <p class="how">I used charts to highlight the role of two- and three-wheelers in India, then looked at how software could change the next decade of vehicle design.</p>
@@ -457,20 +497,7 @@ html:has(.viewer[open]){overflow:hidden}
       <div class="gallery"><figure data-label="Market landscape"><img src="assets/img/ev-market-800.webp" srcset="assets/img/ev-market-480.webp 480w, assets/img/ev-market-800.webp 800w, assets/img/ev-market-1200.webp 1200w, assets/img/ev-market-1600.webp 1600w, assets/img/ev-market-1920.webp 1920w" sizes="(max-width: 920px) 95vw, 60vw" width="1920" height="1080" alt="The Electric Decade market landscape tables" loading="lazy" decoding="async"></figure><figure data-label="Key figures"><img src="assets/img/ev-numbers-800.webp" srcset="assets/img/ev-numbers-480.webp 480w, assets/img/ev-numbers-800.webp 800w, assets/img/ev-numbers-1200.webp 1200w, assets/img/ev-numbers-1600.webp 1600w, assets/img/ev-numbers-1920.webp 1920w" sizes="(max-width: 920px) 95vw, 60vw" width="1920" height="1080" alt="EV deck slide: Four Numbers That Define 2026" loading="lazy" decoding="async"></figure><figure data-label="Software timeline"><img src="assets/img/ev-software-800.webp" srcset="assets/img/ev-software-480.webp 480w, assets/img/ev-software-800.webp 800w, assets/img/ev-software-1200.webp 1200w, assets/img/ev-software-1600.webp 1600w, assets/img/ev-software-1920.webp 1920w" sizes="(max-width: 920px) 95vw, 60vw" width="1920" height="1080" alt="EV deck slide: The Vehicle Is Becoming a Software Product, a technology timeline" loading="lazy" decoding="async"></figure></div>
     </article>
 
-    <article class="case" id="halffried">
-      <div class="case-copy">
-        <p class="case-no">07 of 07</p>
-        <h3>Half Fried</h3>
-        <p class="problem">A Delhi momo kitchen has a following on YouTube. How could viewers find the menu and visit the shop?</p>
-        <p class="how">I designed and built a mobile website with a menu styled like an order ticket, plus quick links for calls and directions.</p>
-        <dl class="facts"><div><dt>Format</dt><dd>Website concept</dd></div><div><dt>Status</dt><dd>Unofficial demo</dd></div></dl>
-        <a class="case-link" href="https://halffried-concept-demo.vercel.app/" target="_blank" rel="noopener">View the live demo <span aria-hidden="true">↗</span></a>
-        <p class="case-note">Independent demo using photos from Half Fried’s public channels and Google listing. Half Fried did not commission or endorse it.</p>
-      </div>
-      <div class="gallery"><figure data-label="Homepage"><img src="assets/img/halffried-hero-800.webp" srcset="assets/img/halffried-hero-800.webp 800w, assets/img/halffried-hero-1200.webp 1200w, assets/img/halffried-hero-1600.webp 1600w, assets/img/halffried-hero-2400.webp 2400w" sizes="(max-width: 920px) 95vw, 60vw" width="2400" height="1350" alt="Half Fried concept website on desktop and phone: the headline Steamed. Fried. Drowned in makhani. beside a close-up of momos in makhani gravy." loading="lazy" decoding="async"></figure><figure data-label="Menu"><img src="assets/img/halffried-ticket-800.webp" srcset="assets/img/halffried-ticket-800.webp 800w, assets/img/halffried-ticket-1200.webp 1200w, assets/img/halffried-ticket-1600.webp 1600w" sizes="(max-width: 920px) 95vw, 60vw" width="1600" height="900" alt="Half Fried menu designed as a kitchen order ticket, showing the plain and gravy momo styles by veg, paneer and chicken." loading="lazy" decoding="async"></figure><figure data-label="Vlog"><img src="assets/img/halffried-vlog-800.webp" srcset="assets/img/halffried-vlog-800.webp 800w, assets/img/halffried-vlog-1200.webp 1200w, assets/img/halffried-vlog-1600.webp 1600w" sizes="(max-width: 920px) 95vw, 60vw" width="1600" height="900" alt="Half Fried vlog section: the latest YouTube episode and a row of shorts." loading="lazy" decoding="async"></figure></div>
-    </article>
-
-    <div class="extras">
+    <div class="extras solo">
       <article id="deck-rescue">
         <p class="kind">Deck Rescue, illustrative demo</p>
         <h3>Make the bottleneck visible</h3>
@@ -481,15 +508,7 @@ html:has(.viewer[open]){overflow:hidden}
         </div>
         <p>I put the cause in the headline and used a three-step flow to show where the handoff breaks.</p>
       </article>
-      <article id="concepts">
-        <p class="kind">Concepts</p>
-        <h3>AI-assisted campaign visuals</h3>
-        <p>Self-initiated brand concepts, not client work. AI image tools make the raw imagery; I do the art direction, typography and layout.</p>
-        <div class="posters">
-          <figure><img src="assets/img/concept-two-worlds-720.webp" srcset="assets/img/concept-two-worlds-320.webp 320w, assets/img/concept-two-worlds-480.webp 480w, assets/img/concept-two-worlds-720.webp 720w, assets/img/concept-two-worlds-960.webp 960w" sizes="(max-width: 920px) 45vw, 240px" width="960" height="1200" alt="Bowl &amp; Burrito Co. concept poster: Two Worlds. One Bite." loading="lazy" decoding="async"><figcaption>Bowl &amp; Burrito Co., campaign concept</figcaption></figure>
-          <figure><img src="assets/img/concept-serene-720.webp" srcset="assets/img/concept-serene-320.webp 320w, assets/img/concept-serene-480.webp 480w, assets/img/concept-serene-720.webp 720w, assets/img/concept-serene-960.webp 960w" sizes="(max-width: 920px) 45vw, 240px" width="960" height="1440" alt="Serene Tea concept post: Discover Soulful Blends" loading="lazy" decoding="async"><figcaption>Serene Tea, Instagram concept</figcaption></figure>
-        </div>
-      </article>
+      
     </div>
   </div>
 </section>
@@ -519,25 +538,25 @@ html:has(.viewer[open]){overflow:hidden}
       <article class="svc lead">
         <div class="svc-top"><h3>Pitch deck, written &amp; designed</h3><div class="price"><small>Starting at</small><b>₹12,999</b><span>$449</span></div></div>
         <p>For founders raising or selling. We agree the story first, then I write the slide copy and design the deck from scratch.</p>
-        <ul><li>12–15 slides</li><li>Narrative outline you approve first</li><li>Slide copy and design</li><li>Short send-ahead version</li></ul>
+        <ul><li>12–15 slides</li><li>Usually 5 to 7 working days</li><li>Narrative outline you approve first</li><li>Slide copy and design</li><li>Short send-ahead version</li></ul>
         <a class="ask" data-email href="mailto:rahulgaur11work@gmail.com?subject=Enquiry%20about%20Pitch%20deck&amp;body=Hi%20Rahul%2C%0D%0A%0D%0AI%E2%80%99m%20interested%20in%20Pitch%20deck.%0D%0A%0D%0ASlide%20count%3A%0D%0ADeadline%3A%0D%0ABrief%20or%20draft%20link%3A%0D%0A">Ask about Pitch deck</a>
       </article>
       <article class="svc side">
         <div class="svc-top"><h3>Deck Rescue</h3><div class="price"><small>Starting at</small><b>₹4,999</b><span>$149</span></div></div>
         <p>You have a draft from Gamma, Canva, ChatGPT or an old template that looks AI-made or tired. I rewrite headlines into sentences that make the point and rebuild it as a clean, editable file.</p>
-        <ul><li>Up to 12 slides</li><li>Headline &amp; flow rewrite</li><li>PowerPoint, Google Slides or Canva</li><li>1 revision round</li></ul>
+        <ul><li>Up to 12 slides</li><li>Usually 2 to 3 working days</li><li>Headline &amp; flow rewrite</li><li>PowerPoint, Google Slides or Canva</li><li>1 revision round</li></ul>
         <a class="ask" data-email href="mailto:rahulgaur11work@gmail.com?subject=Enquiry%20about%20Deck%20Rescue&amp;body=Hi%20Rahul%2C%0D%0A%0D%0AI%E2%80%99m%20interested%20in%20Deck%20Rescue.%0D%0A%0D%0ASlide%20count%3A%0D%0ADeadline%3A%0D%0ADraft%20link%3A%0D%0A">Ask about Deck Rescue</a>
       </article>
       <article class="svc side">
         <div class="svc-top"><h3>Content &amp; SEO writing</h3><div class="price"><small>Starting at</small><b>₹3,000</b><span>$75 per article</span></div></div>
         <p>Researched articles built around what your customers search for, with a clear point of view. Outline approved before I draft.</p>
-        <ul><li>1,200–1,500 words</li><li>Search-intent research</li><li>Title, meta description, internal links</li></ul>
+        <ul><li>1,200–1,500 words</li><li>Usually 2 to 3 working days</li><li>Search-intent research</li><li>Title, meta description, internal links</li></ul>
         <a class="ask" data-email href="mailto:rahulgaur11work@gmail.com?subject=Enquiry%20about%20SEO%20writing&amp;body=Hi%20Rahul%2C%0D%0A%0D%0AI%E2%80%99m%20interested%20in%20SEO%20writing.%0D%0A%0D%0AArticle%20count%3A%0D%0ADeadline%3A%0D%0ATopic%20or%20brief%20link%3A%0D%0A">Ask about SEO writing</a>
       </article>
       <article class="svc">
         <div class="svc-top"><h3>AI-assisted design &amp; graphics</h3><div class="price"><small>Starting at</small><b>₹4,999</b><span>$129 per set</span></div></div>
         <p>Social campaign sets and ad creatives. AI makes the raw imagery; I do the art direction, type and layout so it stays on-brand.</p>
-        <ul><li>Set of 6 creatives</li><li>Sized for Instagram &amp; LinkedIn</li><li>Editable Canva source</li></ul>
+        <ul><li>Set of 6 creatives</li><li>Usually 3 to 4 working days</li><li>Sized for Instagram &amp; LinkedIn</li><li>Editable Canva source</li></ul>
         <a class="ask" data-email href="mailto:rahulgaur11work@gmail.com?subject=Enquiry%20about%20Campaign%20graphics&amp;body=Hi%20Rahul%2C%0D%0A%0D%0AI%E2%80%99m%20interested%20in%20Campaign%20graphics.%0D%0A%0D%0ANumber%20of%20creatives%3A%0D%0ADeadline%3A%0D%0ABrand%20guidelines%20or%20brief%20link%3A%0D%0A">Ask about Campaign graphics</a>
       </article>
       <article class="svc">
@@ -546,7 +565,7 @@ html:has(.viewer[open]){overflow:hidden}
         <a class="ask" data-email href="mailto:rahulgaur11work@gmail.com?subject=Enquiry%20about%20a%20deck%20retainer">Ask about a retainer</a>
       </article>
     </div>
-    <p class="fine">Starting prices in INR, with USD for international clients. GST extra where it applies. Payment through Freelancer.com is available.</p>
+    <p class="fine">Delivery times are typical and depend on scope; I confirm the date with your quote. Starting prices in INR, with USD for international clients. GST extra where it applies. Payment through Freelancer.com is available.</p>
   </div>
 </section>
 
@@ -569,13 +588,14 @@ html:has(.viewer[open]){overflow:hidden}
   <div class="wrap about">
     <div class="about-body">
       <h2 class="h2" style="margin-bottom:2rem">About</h2>
+      <figure class="portrait"><img src="assets/img/rahul-480.webp" srcset="assets/img/rahul-480.webp 480w, assets/img/rahul-800.webp 800w" sizes="(max-width: 920px) 60vw, 240px" width="800" height="1000" alt="Rahul Gaur, smiling, in glasses and a white shirt" loading="lazy" decoding="async"><figcaption>You work with me directly, from brief to final file.</figcaption></figure>
       <p class="about-lead">I came to slides from science, not art school.</p>
       <p>I studied biomedical science and then biotechnology. Since 2022 I’ve designed presentations and pitch decks for clients on Freelancer.com, and I write about AI tools and workflows for <em>Write A Catalyst</em> on Medium.</p>
       <p>Because I write and design, I can take a deck from a messy brief to finished slides on my own: the argument, the slide copy and the design, in one consistent voice.</p>
     </div>
     <dl class="about-facts">
       <div><dt>Education</dt><dd>M.Sc. Biotechnology, Amity<br>B.Sc. (Hons) Biomedical Science, Gurukula Kangri Vishwavidyalaya</dd></div>
-      <div><dt>Freelancing</dt><dd>On <a href="https://www.freelancer.com/u/rahulgaur86431" target="_blank" rel="noopener">Freelancer.com</a> since 2022</dd></div>
+      <div><dt>Freelancing</dt><dd>On <a href="https://www.freelancer.in/u/rahulgaur86431" target="_blank" rel="noopener">Freelancer</a> since September 2022, identity verified</dd></div>
       <div><dt>Writing</dt><dd><a href="https://medium.com/@InsightfulEdge" target="_blank" rel="noopener">Medium</a>, Write A Catalyst</dd></div>
       <div><dt>Tools</dt><dd>PowerPoint, Google Slides, Canva, Gamma, ChatGPT, Claude</dd></div>
     </dl>
