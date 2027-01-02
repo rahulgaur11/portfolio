@@ -300,7 +300,7 @@ html:has(.viewer[open]){overflow:hidden}
 .rescue-link:hover{color:var(--pine)}
 .cmp-wrap{margin:0}
 .cmp-wrap figcaption{margin-top:.8rem;font-size:.875rem;color:var(--graphite)}
-.compare{--pos:8%;position:relative;container-type:inline-size;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px var(--rule),0 30px 60px -36px rgba(21,24,27,.45);cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.compare{--pos:5%;position:relative;container-type:inline-size;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px var(--rule),0 30px 60px -36px rgba(21,24,27,.45);cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none}
 .cmp-slide{position:absolute;inset:0;padding:6.5cqi 7cqi;display:flex;flex-direction:column}
 .cmp-slide.before{background:#fff;color:#262626;font-family:Calibri,Carlito,Arial,Helvetica,sans-serif}
 .before strong{font-weight:400;font-size:5.4cqi;line-height:1.1;color:#1F3864;padding-bottom:1.8cqi;border-bottom:.3cqi solid #4472C4}
@@ -561,7 +561,7 @@ html:has(.viewer[open]){overflow:hidden}
           <a class="rescue-link" href="#services">Deck Rescue starts at ₹4,999 ($149)</a>
         </div>
         <figure class="cmp-wrap">
-          <div class="compare" style="--pos:8%">
+          <div class="compare" style="--pos:5%">
             <div class="cmp-slide before" aria-hidden="true">
               <strong>Operations Overview</strong>
               <ul><li>Our team uses multiple tools to review approvals</li><li>Track status</li><li>Coordinate next steps across teams</li></ul>
@@ -575,7 +575,7 @@ html:has(.viewer[open]){overflow:hidden}
             <span class="cmp-tag l" aria-hidden="true">Before</span>
             <span class="cmp-tag r" aria-hidden="true">After</span>
             <span class="cmp-handle" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            <input type="range" min="0" max="100" value="8" aria-label="Compare the original slide with the redesign. Lower shows more of the original, higher shows more of the redesign." aria-valuetext="8 percent">
+            <input type="range" min="0" max="100" value="5" aria-label="Compare the original slide with the redesign. Lower shows more of the original, higher shows more of the redesign." aria-valuetext="5 percent">
           </div>
           <figcaption>Drag the line to compare the original draft with the redesigned slide.</figcaption>
         </figure>
