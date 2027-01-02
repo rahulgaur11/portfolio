@@ -55,6 +55,7 @@
       ring.style.setProperty('--card-w', W + 'px');
       cards.forEach(c => { c.style.width = W + 'px'; });
       span = W + gap; total = span * cards.length; half = vw / 2;
+      ring.style.height = Math.round(W * 0.5625 + (vw < 700 ? 70 : 110)) + 'px';
     };
     const render = () => {
       cards.forEach((c, i) => {
@@ -62,8 +63,8 @@
         x = ((x % total) + total) % total;
         if (x > total / 2) x -= total;
         const tt = Math.max(-1.7, Math.min(1.7, x / (half || 1)));
-        const z = tt * tt * 110;
-        const ry = -tt * 24;
+        const z = tt * tt * 150;
+        const ry = -tt * 30;
         c.style.transform = `translate3d(${x - W / 2}px, 0, ${z}px) rotateY(${ry}deg)`;
         c.style.zIndex = String(100 + Math.round(z));
       });
