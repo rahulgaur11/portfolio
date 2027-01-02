@@ -188,7 +188,7 @@
     if (!entries.some((en) => en.isIntersecting)) return;
     io.disconnect();
     if (dragging) return;
-    const keys = [[0, 50], [450, 28], [1100, 64], [1600, 50]];
+    const keys = [[0, 8], [900, 90], [2100, 8]];
     const t0 = performance.now();
     const ease = (t) => t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
     const step = (now) => {
