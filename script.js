@@ -153,3 +153,55 @@
     row.append(read); g.append(row);
   });
 })();
+
+// Deck Rescue before/after comparison
+(() => {
+  const box = document.querySelector('.compare');
+  if (!box) return;
+  const input = box.querySelector('input');
+  const set = (v) => {
+    v = Math.max(0, Math.min(100, v));
+    box.style.setProperty('--pos', v + '%');
+    input.value = Math.round(v);
+    input.setAttribute('aria-valuetext', Math.round(v) + ' percent');
+  };
+  const fromEvent = (e) => {
+    const r = box.getBoundingClientRect();
+    set(((e.clientX - r.left) / r.width) * 100);
+  };
+  let dragging = false;
+  box.addEventListener('pointerdown', (e) => {
+    dragging = true;
+    box.setPointerCapture(e.pointerId);
+    fromEvent(e);
+  });
+  box.addEventListener('pointermove', (e) => { if (dragging) fromEvent(e); });
+  const stop = () => { dragging = false; };
+  box.addEventListener('pointerup', stop);
+  box.addEventListener('pointercancel', stop);
+  input.addEventListener('input', () => set(+input.value));
+
+  // One gentle hint the first time the slider comes into view
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduceMotion || !('IntersectionObserver' in window)) return;
+  const io = new IntersectionObserver((entries) => {
+    if (!entries.some((en) => en.isIntersecting)) return;
+    io.disconnect();
+    if (dragging) return;
+    const keys = [[0, 50], [450, 28], [1100, 64], [1600, 50]];
+    const t0 = performance.now();
+    const ease = (t) => t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+    const step = (now) => {
+      if (dragging) return;
+      const t = now - t0;
+      let i = 0;
+      while (i < keys.length - 2 && t > keys[i + 1][0]) i++;
+      const [ta, va] = keys[i], [tb, vb] = keys[i + 1];
+      const k = Math.min(1, Math.max(0, (t - ta) / (tb - ta)));
+      set(va + (vb - va) * ease(k));
+      if (t < keys[keys.length - 1][0]) requestAnimationFrame(step);
+    };
+    setTimeout(() => requestAnimationFrame(step), 250);
+  }, { threshold: 0.6 });
+  io.observe(box);
+})();

@@ -162,27 +162,12 @@ button{font:inherit;color:inherit}
 .extras h3{font:600 clamp(1.6rem,1.2rem + 1.4vw,2.4rem)/1.05 var(--sans);letter-spacing:-.04em;margin:.2rem 0 1rem}
 .extras .kind{font-size:.875rem;color:var(--graphite);margin:0}
 .extras p{max-width:46ch}
-.rescue-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:1.4rem 0}
-.rescue-grid figure{margin:0;display:grid;grid-template-rows:1fr auto}
-.rescue-grid figcaption{margin-top:.55rem;font-size:.8125rem;color:var(--graphite)}
-.sample-slide{min-height:170px;padding:9%;display:flex;flex-direction:column;justify-content:center;gap:.5em;background:var(--sheet);border:1px solid var(--rule);border-radius:10px;font-size:.9375rem;line-height:1.35}
-.sample-slide strong{font-size:1.08em;letter-spacing:-.01em}
-.sample-slide p{margin:0;color:var(--graphite)}
-.sample-slide.final{background:var(--pine);border-color:var(--pine);color:var(--sheet)}
-.sample-slide.final p{color:#CFE0D8}
 .posters{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start;margin-top:1.4rem}
 .posters figure{margin:0}
 .posters img{border-radius:10px}
 .posters figcaption{font-size:.8125rem;color:var(--graphite);margin-top:.55rem}
 
 /* ---------- process ---------- */
-.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink)}
-.steps li{padding:1.5rem 1.5rem 0 0;border-right:1px solid var(--rule);min-height:15rem;display:flex;flex-direction:column}
-.steps li+li{padding-left:1.5rem}
-.steps li:last-child{border-right:0}
-.steps .sn{font:600 clamp(2.6rem,2rem + 1.6vw,3.8rem)/1 var(--sans);letter-spacing:-.05em;color:var(--pine)}
-.steps h3{font:600 1.35rem/1.2 var(--sans);letter-spacing:-.02em;margin:auto 0 .5rem;padding-top:2.5rem}
-.steps p{margin:0;color:var(--graphite);font-size:var(--t-sm)}
 
 /* ---------- services ---------- */
 .svc-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px}
@@ -294,7 +279,6 @@ html:has(.viewer[open]){overflow:hidden}
 .proof-note a{color:var(--ink)}
 .proof-note a+a{margin-left:.6rem;font-weight:600}
 .extras.solo{grid-template-columns:1fr}
-.extras.solo .rescue-grid{max-width:980px}
 .portrait{margin:0;align-self:start}
 .about:has(.portrait){grid-template-columns:minmax(0,3fr) minmax(0,5fr) minmax(0,4fr);gap:clamp(1.75rem,1rem + 3vw,4rem)}
 @media (max-width:920px){.about:has(.portrait){grid-template-columns:1fr}.portrait{max-width:260px}}
@@ -304,16 +288,84 @@ html:has(.viewer[open]){overflow:hidden}
 @media (max-width:920px){.proof-head{grid-template-columns:1fr}.quotes{grid-template-columns:1fr 1fr}.q-lead{grid-row:auto;grid-column:1/-1}.quotes .q:last-child{grid-column:auto}}
 @media (max-width:760px){.proof-stats{grid-template-columns:1fr 1fr;row-gap:1.2rem}.quotes{grid-template-columns:1fr}}
 
+/* ---------- deck rescue: before/after ---------- */
+.rescue{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(2rem,1rem + 3vw,4.5rem);align-items:center}
+.rescue-copy>p:not(.kind){color:var(--graphite)}
+.rescue-steps{list-style:none;margin:1.6rem 0 1.4rem;padding:0;border-top:1px solid var(--rule);max-width:34rem}
+.rescue-steps li{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--rule);font-size:var(--t-sm);line-height:1.35}
+.rescue-steps span{color:var(--graphite)}
+.rescue-steps s{color:var(--graphite);text-decoration-thickness:1px}
+.rescue-steps b{font-weight:600;letter-spacing:-.01em}
+.rescue-link{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--ink);text-underline-offset:.25em}
+.rescue-link:hover{color:var(--pine)}
+.cmp-wrap{margin:0}
+.cmp-wrap figcaption{margin-top:.8rem;font-size:.875rem;color:var(--graphite)}
+.compare{--pos:50%;position:relative;container-type:inline-size;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px var(--rule),0 30px 60px -36px rgba(21,24,27,.45);cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.cmp-slide{position:absolute;inset:0;padding:6.5cqi 7cqi;display:flex;flex-direction:column}
+.cmp-slide.before{background:#fff;color:#262626;font-family:Calibri,Carlito,Arial,Helvetica,sans-serif}
+.before strong{font-weight:400;font-size:5.4cqi;line-height:1.1;color:#1F3864;padding-bottom:1.8cqi;border-bottom:.3cqi solid #4472C4}
+.before ul{margin:3.6cqi 0 0;padding-left:3.4cqi;font-size:2.9cqi;line-height:1.55;color:#404040}
+.before .pg{margin-top:auto;align-self:flex-end;font-size:1.7cqi;color:#8C8C8C}
+.cmp-slide.after{background:var(--pine);color:var(--sheet);clip-path:inset(0 0 0 var(--pos))}
+.after strong{font-weight:600;font-size:5.9cqi;line-height:1.02;letter-spacing:-.04em;max-width:15ch}
+.after>p{margin:2.4cqi 0 0;font-size:2.15cqi;line-height:1.4;color:#B9D0C6;max-width:44ch}
+.flow{list-style:none;margin:auto 0 1cqi;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5cqi}
+.flow li{position:relative;padding:2.3cqi 2.4cqi;border:.2cqi solid rgba(246,247,244,.38);border-radius:1.4cqi;font-size:2.45cqi;line-height:1.15;font-weight:500}
+.flow li:not(:last-child)::after{content:"";position:absolute;top:50%;left:calc(100% + .8cqi);width:3.4cqi;height:.2cqi;background:rgba(246,247,244,.6)}
+.flow li:not(:last-child)::before{content:"";position:absolute;top:50%;left:calc(100% + 3.6cqi);width:1.1cqi;height:1.1cqi;margin-top:-.45cqi;border-top:.2cqi solid rgba(246,247,244,.6);border-right:.2cqi solid rgba(246,247,244,.6);transform:translateY(-.1cqi) rotate(45deg);transform-origin:center}
+.flow li.break{background:var(--sheet);border-color:var(--sheet);color:var(--pine-deep);font-weight:600;box-shadow:0 0 0 1cqi rgba(240,179,90,.28)}
+.flow li.break::after{content:"Handoff breaks here";position:absolute;left:0;bottom:calc(100% + 1.8cqi);font-size:1.75cqi;font-weight:600;color:#F0B35A;white-space:nowrap}
+.cmp-tag{position:absolute;top:2.4cqi;z-index:3;padding:.35em .85em;border-radius:999px;font-size:max(11px,1.55cqi);line-height:1;font-weight:600;pointer-events:none}
+.cmp-tag.l{left:2.4cqi;background:#EDEFF2;color:#404040}
+.cmp-tag.r{right:2.4cqi;background:var(--sheet);color:var(--pine-deep)}
+.cmp-handle{position:absolute;top:0;bottom:0;left:var(--pos);z-index:3;width:2px;margin-left:-1px;background:var(--sheet);box-shadow:0 0 0 1px rgba(21,24,27,.12);pointer-events:none}
+.cmp-handle svg{position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;padding:12px;box-sizing:border-box;border-radius:50%;background:var(--sheet);color:var(--pine-deep);box-shadow:0 6px 18px rgba(21,24,27,.28)}
+.compare input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;pointer-events:none}
+.compare:has(input:focus-visible) .cmp-handle svg{outline:2px solid var(--ink);outline-offset:3px}
+
+/* ---------- process ---------- */
+.flowline{--g:clamp(1rem,.5rem + 1.2vw,1.75rem);list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2.5rem var(--g)}
+.flowline>li{display:flex;flex-direction:column;min-width:0}
+.flowline h3{font:600 1.3rem/1.2 var(--sans);letter-spacing:-.025em;margin:0 0 .45rem}
+.flowline>li>p:last-child{margin:0;color:var(--graphite);font-size:var(--t-sm);line-height:1.5}
+.pn{display:flex;align-items:center;gap:.7rem;margin:1.3rem 0 .9rem;font-size:.875rem;color:var(--graphite)}
+.pn b{flex:none;display:grid;place-items:center;width:1.9rem;height:1.9rem;border-radius:50%;background:var(--ink);color:var(--sheet);font:600 .85rem/1 var(--sans)}
+.pn::after{content:"";flex:1;height:1px;background:var(--rule);margin-right:calc(-1 * var(--g))}
+.flowline>li:last-child .pn::after{margin-right:0;background:linear-gradient(90deg,var(--rule),transparent)}
+.pv{position:relative;aspect-ratio:4/3;border-radius:12px;background:var(--sheet);box-shadow:0 0 0 1px var(--rule);overflow:hidden}
+.pv-sheet{position:absolute;left:12%;top:13%;width:48%;height:76%;padding:9% 8%;box-sizing:border-box;background:#fff;border-radius:6px;box-shadow:0 10px 24px -14px rgba(21,24,27,.4);transform:rotate(-4deg);display:flex;flex-direction:column;gap:9%}
+.pv-sheet i{display:block;height:5px;width:var(--w);border-radius:3px;background:#D9DDD6}
+.pv-sheet i:first-child{height:8px;background:var(--graphite)}
+.pv-chips{position:absolute;right:9%;top:24%;display:flex;flex-direction:column;align-items:flex-end;gap:.45rem}
+.pv-chips span,.pv-fmt span{padding:.32rem .6rem;border-radius:999px;font-size:.75rem;line-height:1.1;font-weight:500;white-space:nowrap}
+.pv-chips span{background:#fff;color:var(--ink);box-shadow:0 0 0 1px var(--rule),0 6px 14px -10px rgba(21,24,27,.5)}
+.pv-chips span:nth-child(2){margin-right:14%}
+.pv-outline ol{position:absolute;inset:14% 12% 26%;margin:0;padding:0;list-style:none;display:flex;flex-direction:column;justify-content:space-between}
+.pv-outline li{display:flex;align-items:center;gap:.7rem}
+.pv-outline b{flex:none;width:1.3rem;font:600 .72rem/1 var(--sans);color:var(--graphite)}
+.pv-outline li i{display:block;height:7px;width:var(--w);border-radius:4px;background:var(--ink);opacity:.82}
+.pv-outline li:nth-child(n+2) i{background:#C9CEC6;opacity:1}
+.pv-ok{position:absolute;left:12%;bottom:10%;display:inline-flex;align-items:center;gap:.35rem;padding:.32rem .65rem;border-radius:999px;background:var(--pine);color:var(--sheet);font-size:.75rem;font-weight:600;line-height:1.1}
+.pv-wf{position:absolute;left:11%;right:11%;top:50%;aspect-ratio:16/9;transform:translateY(-50%);padding:6% 7%;box-sizing:border-box;background:#fff;border-radius:6px;box-shadow:0 10px 24px -14px rgba(21,24,27,.4);display:flex;flex-direction:column}
+.pv-wf .h{display:block;height:9px;width:74%;border-radius:4px;background:var(--ink)}
+.pv-wf .h2{display:block;height:9px;width:48%;margin-top:6px;border-radius:4px;background:#C9CEC6}
+.pv-bars{margin-top:auto;height:46%;display:flex;align-items:flex-end;gap:7%;border-bottom:1px solid var(--rule)}
+.pv-bars i{flex:1;height:var(--h);border-radius:3px 3px 0 0;background:#B9D0C6}
+.pv-bars i:last-child{background:var(--pine)}
+.pv-file{background:var(--pine-deep);box-shadow:none}
+.pv-file img{position:absolute;left:11%;right:11%;top:16%;width:78%;height:auto;border-radius:5px;box-shadow:0 16px 30px -16px rgba(0,0,0,.6)}
+.pv-fmt{position:absolute;left:11%;right:11%;bottom:9%;display:flex;flex-wrap:wrap;gap:.35rem}
+.pv-fmt span{background:rgba(246,247,244,.12);color:var(--sheet);box-shadow:inset 0 0 0 1px rgba(246,247,244,.22)}
+@media (max-width:1100px){.flowline{grid-template-columns:repeat(2,minmax(0,1fr))}.flowline>li:nth-child(2) .pn::after{margin-right:0;background:linear-gradient(90deg,var(--rule),transparent)}}
+@media (max-width:920px){.rescue{grid-template-columns:1fr}}
+@media (max-width:560px){.flowline{grid-template-columns:1fr;gap:2.25rem}.flowline .pn::after{margin-right:0}.rescue-steps li{grid-template-columns:1fr;gap:.15rem}}
+
 /* ---------- responsive ---------- */
 @media (max-width:1100px){
   .head-in{grid-template-columns:auto 1fr}
   .nav{justify-self:end}
   .status{display:none}
   .head-end{grid-column:auto}
-  .steps{grid-template-columns:1fr 1fr}
-  .steps li:nth-child(2){border-right:0}
-  .steps li:nth-child(3){padding-left:0}
-  .steps li:nth-child(n+3){border-top:1px solid var(--rule)}
   .svc,.svc.lead,.svc.side{grid-column:span 12;grid-row:auto;min-height:0}
 }
 @media (max-width:920px){
@@ -327,11 +379,6 @@ html:has(.viewer[open]){overflow:hidden}
 @media (max-width:760px){
   .nav{display:none}
   .head-in{height:64px}
-  .steps{grid-template-columns:1fr}
-  .steps li,.steps li+li{padding:1.25rem 0;border-right:0;min-height:0;border-top:1px solid var(--rule)}
-  .steps li:first-child{border-top:0}
-  .steps h3{padding-top:.75rem}
-  .rescue-grid{grid-template-columns:1fr}
   .stats{gap:.5rem 1.6rem}
   .posts a{grid-template-columns:1fr;gap:.35rem}
   .about-facts div{grid-template-columns:1fr;gap:.2rem}
@@ -500,17 +547,38 @@ html:has(.viewer[open]){overflow:hidden}
     </article>
 
     <div class="extras solo">
-      <article id="deck-rescue">
-        <p class="kind">Deck Rescue, illustrative demo</p>
-        <h3>Make the bottleneck visible</h3>
-        <div class="rescue-grid">
-          <figure><div class="sample-slide"><strong>Operations Overview</strong><p>Our team uses multiple tools to review approvals, track status and coordinate next steps across teams.</p></div><figcaption>Original draft</figcaption></figure>
-          <figure><div class="sample-slide"><strong>Approvals stall when the next owner is unclear</strong><p>Requests move between email and chat. The next reviewer has to chase the handoff.</p></div><figcaption>Headline and copy rewrite</figcaption></figure>
-          <figure><div class="sample-slide final"><strong>Approvals stall when the next owner is unclear</strong><p>Email request → Chat follow-up → Owner unclear</p></div><figcaption>Redesigned slide</figcaption></figure>
+      <article id="deck-rescue" class="rescue">
+        <div class="rescue-copy">
+          <p class="kind">Deck Rescue, illustrative demo</p>
+          <h3>Make the bottleneck visible</h3>
+          <p>I put the cause in the headline and used a three-step flow to show where the handoff breaks.</p>
+          <ol class="rescue-steps">
+            <li><span>Original draft</span><s>Operations Overview</s></li>
+            <li><span>Headline rewrite</span><b>Approvals stall when the next owner is unclear</b></li>
+            <li><span>Redesigned slide</span><b>Email request, chat follow-up, then no clear owner</b></li>
+          </ol>
+          <a class="rescue-link" href="#services">Deck Rescue starts at ₹4,999 ($149)</a>
         </div>
-        <p>I put the cause in the headline and used a three-step flow to show where the handoff breaks.</p>
+        <figure class="cmp-wrap">
+          <div class="compare" style="--pos:50%">
+            <div class="cmp-slide before" aria-hidden="true">
+              <strong>Operations Overview</strong>
+              <ul><li>Our team uses multiple tools to review approvals</li><li>Track status</li><li>Coordinate next steps across teams</li></ul>
+              <span class="pg">4</span>
+            </div>
+            <div class="cmp-slide after" aria-hidden="true">
+              <strong>Approvals stall when the next owner is unclear</strong>
+              <p>Requests move between email and chat. The next reviewer has to chase the handoff.</p>
+              <ol class="flow"><li>Email request</li><li>Chat follow-up</li><li class="break">Owner unclear</li></ol>
+            </div>
+            <span class="cmp-tag l" aria-hidden="true">Before</span>
+            <span class="cmp-tag r" aria-hidden="true">After</span>
+            <span class="cmp-handle" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <input type="range" min="0" max="100" value="50" aria-label="Compare the original slide with the redesign. Lower shows more of the original, higher shows more of the redesign." aria-valuetext="50 percent">
+          </div>
+          <figcaption>Drag the line to compare the original draft with the redesigned slide.</figcaption>
+        </figure>
       </article>
-      
     </div>
   </div>
 </section>
@@ -521,11 +589,42 @@ html:has(.viewer[open]){overflow:hidden}
       <h2 class="h2">How a deck gets made</h2>
       <p>Story first, then slides. You see the argument before any design starts.</p>
     </div>
-    <ol class="steps">
-      <li><span class="sn">1</span><h3>Send the brief</h3><p>Your rough notes, an old deck or a draft from Gamma, Canva or ChatGPT, plus what it’s for and your deadline.</p></li>
-      <li><span class="sn">2</span><h3>Agree the story</h3><p>A narrative outline you approve first, so the argument is settled before the slides.</p></li>
-      <li><span class="sn">3</span><h3>Write and design</h3><p>I write the slide copy and design the deck, with headlines that make the point.</p></li>
-      <li><span class="sn">4</span><h3>Get an editable file</h3><p>A clean file in PowerPoint, Google Slides or Canva that you can keep editing yourself.</p></li>
+    <ol class="flowline">
+      <li>
+        <div class="pv pv-brief" aria-hidden="true">
+          <div class="pv-sheet"><i style="--w:70%"></i><i style="--w:92%"></i><i style="--w:84%"></i><i style="--w:56%"></i><i style="--w:88%"></i><i style="--w:40%"></i></div>
+          <div class="pv-chips"><span>Rough notes</span><span>Old deck</span><span>AI draft</span></div>
+        </div>
+        <p class="pn"><b>1</b>From you</p>
+        <h3>Send the brief</h3>
+        <p>Your rough notes, an old deck or a draft from Gamma, Canva or ChatGPT, plus what it’s for and your deadline.</p>
+      </li>
+      <li>
+        <div class="pv pv-outline" aria-hidden="true">
+          <ol><li><b>1</b><i style="--w:82%"></i></li><li><b>2</b><i style="--w:64%"></i></li><li><b>3</b><i style="--w:90%"></i></li><li><b>4</b><i style="--w:58%"></i></li><li><b>5</b><i style="--w:74%"></i></li></ol>
+          <span class="pv-ok"><svg viewBox="0 0 16 16" width="12" height="12"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Outline approved</span>
+        </div>
+        <p class="pn"><b>2</b>You approve</p>
+        <h3>Agree the story</h3>
+        <p>A narrative outline you approve first, so the argument is settled before the slides.</p>
+      </li>
+      <li>
+        <div class="pv pv-design" aria-hidden="true">
+          <div class="pv-wf"><i class="h"></i><i class="h2"></i><div class="pv-bars"><i style="--h:38%"></i><i style="--h:56%"></i><i style="--h:72%"></i><i style="--h:94%"></i></div></div>
+        </div>
+        <p class="pn"><b>3</b>From me</p>
+        <h3>Write and design</h3>
+        <p>I write the slide copy and design the deck, with headlines that make the point.</p>
+      </li>
+      <li>
+        <div class="pv pv-file" aria-hidden="true">
+          <img src="assets/img/curb-model-480.webp" width="480" height="270" alt="" loading="lazy" decoding="async">
+          <div class="pv-fmt"><span>PowerPoint</span><span>Google Slides</span><span>Canva</span></div>
+        </div>
+        <p class="pn"><b>4</b>Yours to keep</p>
+        <h3>Get an editable file</h3>
+        <p>A clean file in PowerPoint, Google Slides or Canva that you can keep editing yourself.</p>
+      </li>
     </ol>
   </div>
 </section>
